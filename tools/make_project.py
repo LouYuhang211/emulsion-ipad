@@ -59,6 +59,7 @@ def main():
                             SDKROOT='iphoneos', SUPPORTED_PLATFORMS='iphoneos iphonesimulator',
                             CODE_SIGN_STYLE='Automatic', DEVELOPMENT_TEAM='', GENERATE_INFOPLIST_FILE='YES',
                             SWIFT_OPTIMIZATION_LEVEL='-Onone' if config=='Debug' else '-O',
+                            SWIFT_ACTIVE_COMPILATION_CONDITIONS='DEBUG' if config=='Debug' else '',
                             DEBUG_INFORMATION_FORMAT='dwarf' if config=='Debug' else 'dwarf-with-dsym',
                             LD_RUNPATH_SEARCH_PATHS=['$(inherited)','@executable_path/Frameworks','@loader_path/Frameworks'])
             if name == 'Emulsion':

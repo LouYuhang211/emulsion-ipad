@@ -170,6 +170,7 @@
 				"DEVELOPMENT_TEAM" = "";
 				"GENERATE_INFOPLIST_FILE" = "NO";
 				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
 				"DEBUG_INFORMATION_FORMAT" = "dwarf";
 				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks");
 				"INFOPLIST_FILE" = "App/Info.plist";
@@ -196,6 +197,7 @@
 				"DEVELOPMENT_TEAM" = "";
 				"GENERATE_INFOPLIST_FILE" = "NO";
 				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "";
 				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
 				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks");
 				"INFOPLIST_FILE" = "App/Info.plist";
@@ -280,6 +282,7 @@
 				"DEVELOPMENT_TEAM" = "";
 				"GENERATE_INFOPLIST_FILE" = "YES";
 				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
 				"DEBUG_INFORMATION_FORMAT" = "dwarf";
 				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks");
 				"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/Emulsion.app/Emulsion";
@@ -301,6 +304,7 @@
 				"DEVELOPMENT_TEAM" = "";
 				"GENERATE_INFOPLIST_FILE" = "YES";
 				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "";
 				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
 				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks");
 				"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/Emulsion.app/Emulsion";
@@ -392,6 +396,7 @@
 				"DEVELOPMENT_TEAM" = "";
 				"GENERATE_INFOPLIST_FILE" = "YES";
 				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
 				"DEBUG_INFORMATION_FORMAT" = "dwarf";
 				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks");
 				"TEST_TARGET_NAME" = "Emulsion";
@@ -412,6 +417,7 @@
 				"DEVELOPMENT_TEAM" = "";
 				"GENERATE_INFOPLIST_FILE" = "YES";
 				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "";
 				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
 				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks");
 				"TEST_TARGET_NAME" = "Emulsion";

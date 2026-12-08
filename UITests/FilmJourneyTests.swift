@@ -9,6 +9,7 @@ final class FilmJourneyTests: XCTestCase {
             let button=app.buttons[identifier].firstMatch
             XCTAssertTrue(button.waitForExistence(timeout:15),identifier)
             for _ in 0..<5 {if button.isHittable{break};app.swipeUp()}
+            XCTAssertTrue(button.isEnabled,identifier+" must be enabled")
             button.tap()
         }
         func shot(_ name:String) {
