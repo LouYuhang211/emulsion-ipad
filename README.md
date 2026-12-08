@@ -4,6 +4,14 @@ A native iPad film-camera playground and participatory digital darkroom. Built w
 
 原生 iPad 胶片相机模拟应用。每一步都需要你的参与：从开盖装卷，一直到逐帧扫描导出。
 
+[下载未签名 IPA 1.0.0](https://github.com/LouYuhang211/emulsion-ipad/releases/download/v1.0.0/Emulsion-iPad-unsigned.ipa) · [构建与测试记录](https://github.com/LouYuhang211/emulsion-ipad/actions/runs/47996684551)
+
+|相机工作台|数字暗房|扫描与成片|
+|---|---|---|
+|![相机](docs/screenshots/camera.png)|![暗房](docs/screenshots/darkroom.png)|![扫描](docs/screenshots/scanner.png)|
+
+以上为 iPad 模拟器实测界面，扫描画面使用应用自带的原创练习插画。
+
 ## 8 款原创相机
 
 |相机|画幅|标准卷张数|操作|
