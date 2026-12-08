@@ -21,12 +21,13 @@ struct WorkCard<Content: View>: View {
     }
 }
 struct LabButton: ButtonStyle {
+    @Environment(\.isEnabled) private var enabled
     var secondary = false
     func makeBody(configuration: Configuration) -> some View {
         configuration.label.font(.headline).frame(minHeight:48).padding(.horizontal,20)
             .foregroundStyle(secondary ? LabColor.cream : LabColor.background)
             .background(secondary ? LabColor.raised : LabColor.brass,in:RoundedRectangle(cornerRadius:13))
-            .opacity(configuration.isPressed ? 0.65 : 1)
+            .opacity(enabled ? (configuration.isPressed ? 0.65 : 1) : 0.32)
     }
 }
 struct WheelControl: View {

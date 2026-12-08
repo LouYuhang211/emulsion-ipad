@@ -28,6 +28,9 @@ struct CameraWorkbench: View {
                 }.padding(26).frame(maxWidth:1400).frame(maxWidth:.infinity)
             }
         }
+        .onAppear {
+            if let loaded = store.state.loadedRoll, store.roll?.id != loaded.id { store.selectRoll(loaded.id) }
+        }
         .fullScreenCover(isPresented:$cameraPresented) {
             SystemCamera(captured:{image in
                 cameraPresented = false
@@ -59,7 +62,7 @@ struct CameraWorkbench: View {
                     Text(store.roll?.stage.cameraLoaded == true ? store.roll!.stock.name : "NO FILM LOADED")
                         .font(.system(.subheadline,design:.monospaced,weight:.bold)).foregroundStyle(LabColor.brass)
                     Spacer()
-                    Text(store.roll.map{String(format:"%02d / %02d",$0.frames.count,$0.capacity)} ?? "— / —")
+                    Text(store.roll.flatMap{$0.stage.cameraLoaded ? String(format:"%02d / %02d",$0.frames.count,$0.capacity) : nil} ?? "— / —")
                         .font(.system(.title2,design:.monospaced,weight:.medium))
                 }
                 if let roll = store.roll, roll.stage.cameraLoaded {
@@ -70,9 +73,9 @@ struct CameraWorkbench: View {
                     }.font(.subheadline).foregroundStyle(LabColor.muted)
                     Rectangle().fill(.black).frame(height:92).overlay {
                         HStack(spacing:10) {
-                            ForEach(0..<min(6,max(1,roll.frames.count)),id:\.self){i in
+                            ForEach(0..<6,id:\.self){i in
                                 RoundedRectangle(cornerRadius:4).fill(Color(red:0.27,green:0.15,blue:0.09))
-                                    .overlay(Text("\(max(1,roll.frames.count-5)+i)").font(.caption.monospaced()).foregroundStyle(LabColor.brass))
+                                    .overlay(Text(i < min(6,roll.frames.count) ? "\(max(1,roll.frames.count-5)+i)" : "·").font(.caption.monospaced()).foregroundStyle(LabColor.brass))
                             }
                         }.padding(12)
                     }.clipShape(RoundedRectangle(cornerRadius:12))
