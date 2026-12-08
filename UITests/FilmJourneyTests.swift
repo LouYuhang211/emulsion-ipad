@@ -29,9 +29,8 @@ final class FilmJourneyTests: XCTestCase {
         for _ in 0..<3 {tap("primaryAction")}
         for _ in 0..<4 {tap("spoolWheel")}
         tap("primaryAction");tap("primaryAction")
-        let slider=app.sliders["temperatureSlider"]
-        XCTAssertTrue(slider.waitForExistence(timeout:5))
-        slider.adjust(toNormalizedSliderPosition:20.0/22.0)
+        for _ in 0..<3 {tap("temperatureUp")}
+        shot("02-temperature-prepared")
         tap("primaryAction")
         shot("02-darkroom")
         for bath in 0..<6 {

@@ -98,6 +98,13 @@ struct DarkroomWorkbench: View {
                     Text("\(Int(roll.temperature))°C").font(.system(size:48,weight:.light,design:.monospaced)).foregroundStyle(LabColor.orange)
                     Slider(value:Binding(get:{roll.temperature},set:{store.setTemperature($0)}),in:18...40,step:1)
                         .accessibilityLabel("水浴温度").accessibilityIdentifier("temperatureSlider")
+                    HStack {
+                        Button {store.setTemperature(max(18,roll.temperature-1))} label:{Label("降1°C",systemImage:"minus")}
+                            .buttonStyle(LabButton(secondary:true)).disabled(roll.temperature<=18).accessibilityIdentifier("temperatureDown")
+                        Spacer()
+                        Button {store.setTemperature(min(40,roll.temperature+1))} label:{Label("升1°C",systemImage:"plus")}
+                            .buttonStyle(LabButton(secondary:true)).disabled(roll.temperature>=40).accessibilityIdentifier("temperatureUp")
+                    }
                     Picker("迫冲风格",selection:Binding(get:{roll.push},set:{store.setPush($0)})) {
                         Text("标准").tag(0);Text("+1档").tag(1);Text("+2档").tag(2)
                     }.pickerStyle(.segmented)
