@@ -1,0 +1,9 @@
+build/
+.DS_Store
+xcuserdata/
+*.xcuserstate
+*.ipa
+*.xcarchive
+__pycache__/
+.local/
+UserPhotos/
